@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+dist/
+
+.env
+.env.*
+
+.playwright-cli/
+*.log
+.DS_Store

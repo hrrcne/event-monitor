@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background: #0a0a0a;
+}
+
+body {
+  overflow: hidden;
+  background: #f4f7fb;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 999px;
+}
+
+.monitor-light {
+  color: #0f172a;
+}
+
+.monitor-light [class*="bg-[#0a0a0a]"],
+.monitor-light [class*="bg-[#080a1a]"],
+.monitor-light [class*="bg-[#111]"],
+.monitor-light .bg-black,
+.monitor-light [class*="bg-black/"] {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.monitor-light [class*="border-white/"] {
+  border-color: rgba(148, 163, 184, 0.24) !important;
+}
+
+.monitor-light [class*="bg-white/["],
+.monitor-light [class*="bg-white/5"],
+.monitor-light [class*="bg-white/10"],
+.monitor-light [class*="bg-white/12"],
+.monitor-light [class*="bg-white/15"],
+.monitor-light [class*="bg-white/20"],
+.monitor-light [class*="bg-white/25"] {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+.monitor-light [class*="ring-white/"] {
+  --tw-ring-color: rgba(148, 163, 184, 0.28) !important;
+}
+
+.monitor-light [class*="text-white/90"],
+.monitor-light [class*="text-white/85"],
+.monitor-light [class*="text-white/80"],
+.monitor-light [class*="text-white/75"] {
+  color: rgba(15, 23, 42, 0.88) !important;
+}
+
+.monitor-light [class*="text-white/70"],
+.monitor-light [class*="text-white/65"],
+.monitor-light [class*="text-white/60"],
+.monitor-light [class*="text-white/55"],
+.monitor-light [class*="text-white/50"] {
+  color: rgba(51, 65, 85, 0.76) !important;
+}
+
+.monitor-light [class*="text-white/45"],
+.monitor-light [class*="text-white/40"],
+.monitor-light [class*="text-white/35"],
+.monitor-light [class*="text-white/32"],
+.monitor-light [class*="text-white/30"] {
+  color: rgba(71, 85, 105, 0.58) !important;
+}
+
+.monitor-light [class*="text-white/28"],
+.monitor-light [class*="text-white/25"],
+.monitor-light [class*="text-white/22"],
+.monitor-light [class*="text-white/20"],
+.monitor-light [class*="text-white/15"] {
+  color: rgba(100, 116, 139, 0.46) !important;
+}
+
+.monitor-light [class*="bg-gradient-to-b"].monitor-video-overlay,
+.monitor-light .monitor-video-overlay {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.18)) !important;
+}
+
+.monitor-light .monitor-video-overlay [class*="text-white/"] {
+  color: rgba(15, 23, 42, 0.84) !important;
+}
